@@ -7,8 +7,6 @@ description: Audit website security and review security-sensitive web developmen
 
 Produce a traceable technical and documentary assessment. ENS refers to Spain's Esquema Nacional de Seguridad. The result is a gap assessment within the examined scope, not ENS or ISO certification.
 
-Author: **Voxiferum**, for **HumaitasTech**, with support from **Codex**.
-
 ## Language
 
 Respond in the language used by the user, including questions, progress updates, findings, reports, and remediation plans. Follow an explicitly requested output language instead when provided. If the conversation changes language, follow the latest clear preference. Preserve official standard names, control identifiers, code, paths, and quoted evidence; explain their meaning in the user's language. These skill instructions remain in English regardless of the response language.
@@ -59,3 +57,9 @@ Maintain audit.json and a generated report.md following the record contract. Kee
 - Sources actually used, including applicable versions and consultation dates. Separate normative criteria from methodological references and framework documentation.
 
 If the user also requests fixes, implement authorized changes, test affected flows, and update the report with before/after results. Do not claim remediation solely because code changed.
+
+## Authorship and sources
+
+- Original authorship: Voxiferum, for HumanitasTech, with support from Codex. See the [README](README.md) for reuse terms and attribution.
+- [Official standards and selection rules](references/standards.md) define the normative baseline. The [bibliography](references/bibliography.md) records methodological references and their role in the review.
+- The [editorial standard](https://github.com/lbettero/padronizar-skills/tree/v1.0.1) guided this revision, prepared with Codex.

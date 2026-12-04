@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 — 2026-12-04
+
+- Standardized authorship and source attribution.
+
 ## 1.4.0 — 2026-11-05
 
 - Added a reproducible credit verification protocol for concurrent debits, lost responses and competing refunds.
